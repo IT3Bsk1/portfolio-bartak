@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+
+header {
+    background: #222;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav a:hover {
+    color: white;
+}
+
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    gap: 50px;
+}
+
+.text {
+    max-width: 400px;
+}
+
+.text h1 {
+    color: limegreen;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: limegreen;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: green;
+}
+
+
+.skills {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.skills h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.icons img {
+    width: 80px;
+    margin: 0 15px;
+}
